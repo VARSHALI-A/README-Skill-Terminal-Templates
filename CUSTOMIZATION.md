@@ -1,43 +1,35 @@
-# 🎨 Customize Your Skill Terminal
+# 🎨 Customize Your Terminal
 
-Make the terminal your own!
+Personalize your GitHub README terminal!
 
-## 1. Change Your Name
+## 1. Choose a Template
 
-Open `terminal.svg`.
+- `terminal.svg` – Green Terminal
+- `purple-terminal.svg` – Purple Terminal
 
-Find:
+## 2. Change Your Name
 
-Your Name
+Find `Your Name` and replace it
+with your own name.
 
-Replace it with your name.
+## 3. Change Technical Skills
 
-## 2. Change Your Skills
+Find the skills section and add your skills.
 
-Find:
-
+Example:
 HTML | CSS | JavaScript | Python
 
-Replace with your technical skills.
+## 4. Change Your Status
 
-## 3. Change Your Status
-
-Find:
-
+Example:
 Learning & Building...
 
-Replace with your current status.
+You can replace it with your current status.
 
-## 4. Change Terminal Colours
+## 5. Add to Your GitHub README
 
-You can customize:
-- Background colour
-- Text colour
-- Border colour
-- Terminal heading colour
+Use:
 
-## 5. Use in GitHub README
+![My Terminal](terminal.svg)
 
-Add this:
-
-![My Skill Terminal](terminal.svg)
+Enjoy customizing!
