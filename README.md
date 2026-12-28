@@ -13,8 +13,30 @@ for GitHub README profiles.
 
 ## 👀 Preview
 
-![Skill Terminal](terminal.svg)
+## 🎨 Available Templates
 
+### 💚 Green Terminal
+
+![Green Terminal](terminal.svg)
+
+### 💜 Purple Terminal
+
+![Purple Terminal](purple-terminal.svg)
+
+## 🚀 How to Use
+
+Copy the SVG file you like into your repository.
+
+Add this code to your GitHub profile README:
+
+![My Skill Terminal](terminal.svg)
+
+Replace the SVG text with your own name,
+technical skills and current status.
+
+## 💙 Open Source
+
+Free to use, customize and contribute!
 ## 🚀 How to Use
 
 1. Open `terminal.svg`.
