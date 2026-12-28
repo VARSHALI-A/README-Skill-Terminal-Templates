@@ -1,0 +1,30 @@
+<svg width="500" height="250" viewBox="0 0 500 250"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <rect width="500" height="250" rx="12" fill="#0d1117"
+        stroke="#30363d"/>
+
+  <circle cx="22" cy="22" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="22" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="22" r="6" fill="#27c93f"/>
+
+  <text x="85" y="27" fill="#8b949e"
+        font-family="monospace" font-size="13">
+    SKILL TERMINAL
+  </text>
+
+  <g font-family="monospace" font-size="15">
+    <text x="25" y="75" fill="#3fb950">$ whoami</text>
+    <text x="25" y="100" fill="#ffffff">Your Name</text>
+
+    <text x="25" y="140" fill="#3fb950">$ skills</text>
+    <text x="25" y="165" fill="#58a6ff">
+      HTML | CSS | JavaScript | Python
+    </text>
+
+    <text x="25" y="205" fill="#3fb950">$ status</text>
+    <text x="25" y="230" fill="#ffffff">
+      Learning &amp; Building...
+    </text>
+  </g>
+</svg>
